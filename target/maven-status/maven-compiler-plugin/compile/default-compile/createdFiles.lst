@@ -1,0 +1,11 @@
+com\music\Main.class
+com\music\PlaylistObserver.class
+com\music\PlayStrategy.class
+com\music\PlaylistManager.class
+com\music\strategies\ShufflePlay.class
+com\music\strategies\RepeatOnePlay.class
+com\music\Song.class
+com\music\gui\PlaylistStatusBar.class
+com\music\gui\SongListView.class
+com\music\gui\StrategySelectorPanel.class
+com\music\strategies\SequentialPlay.class
